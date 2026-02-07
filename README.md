@@ -1,4 +1,4 @@
-# 🌌 Portal de Viajes Multiversales - Rick & Morty Edition
+# 🌌 Portal de Viajes Multiversales - Vue
 
 ¡Bienvenido al panel de control interdimensional! Este proyecto es una interfaz interactiva construida con **Vue 3** y **Bootstrap 5** para gestionar saltos entre universos.
 
